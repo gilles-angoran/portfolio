@@ -33,4 +33,11 @@ Validation fonctionnelle, commit de documentation, push GitHub, vérification de
 - Deploiements automatiques actives.
 - Commande de build : `mkdir -p dist && cp -r index.html css js images dist/`.
 - Repertoire de sortie : dist.
-- Premier deploiement automatique : a verifier.
+- Premier deploiement automatique : reussi (commit 5b1d3a9).
+
+## 27 novembre 2026 - Nettoyage Cloudflare
+
+- Deploiement automatique valide.
+- Projet redondant angoranportfolio supprime.
+- Projet officiel conserve : portfolioangoran.
+- Adresse officielle : https://portfolioangoran.pages.dev/
