@@ -25,3 +25,12 @@ Le dépôt contenait cinq fichiers à la racine, deux commits visibles, dernier 
 ## À suivre
 
 Validation fonctionnelle, commit de documentation, push GitHub, vérification de l'état Cloudflare, puis refonte. Aucun push ni nouveau déploiement n'a été confirmé à ce stade.
+
+## 27 novembre 2026 - Integration GitHub et Cloudflare
+
+- Depot connecte : gilles-angoran/portfolio.
+- Branche de production : main.
+- Deploiements automatiques actives.
+- Commande de build : `mkdir -p dist && cp -r index.html css js images dist/`.
+- Repertoire de sortie : dist.
+- Premier deploiement automatique : a verifier.

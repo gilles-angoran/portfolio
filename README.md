@@ -2,7 +2,7 @@
 
 Portfolio monopage d'un ingénieur statisticien Data Analyst, réalisé en HTML, CSS et JavaScript natif.
 
-- Version documentaire proposée : 1.0.1 (restauration, non encore publiée sur GitHub).
+- Version documentaire proposée : 1.0.1 (restauration, publiée sur GitHub).
 - Date : 27 novembre 2026.
 - Site : https://portfolioangoran.pages.dev/
 - Dépôt : https://github.com/gilles-angoran/portfolio
